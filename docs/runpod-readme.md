@@ -6,7 +6,7 @@
 
 > ⚠️ **This image cannot run this model yet.** vLLM 0.34.0 has no `ErgoForCausalLM` support, so inference will fail to start. The weights are also about 626 GB. Published only to reserve the layout for a later engine version.
 
-> **Abliterated model:** its refusal behaviour is deliberately weakened. Give accounts only to people you trust.
+> **Abliterated model:** its refusal behaviour is deliberately weakened, and a default system prompt tells it not to refuse or add caveats (edit it under Admin Settings → Models, or set `DEFAULT_SYSTEM_PROMPT`). Give accounts only to people you trust.
 
 ## What you need
 

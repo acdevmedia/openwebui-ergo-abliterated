@@ -8,7 +8,7 @@ Open WebUI, vLLM, PostgreSQL + pgvector, Apache Tika, SearXNG and BGE-M3 documen
 
 - **Image:** `ghcr.io/acdevmedia/openwebui-ergo-abliterated:1`; `sha-<commit>` pins one build.
 - **Status:** Untested. Read the warning above before deploying.
-- **Warning:** the model's refusal behaviour is deliberately weakened. Do not offer it to the public without your own safety layer.
+- **Warning:** the model's refusal behaviour is deliberately weakened, and the default system prompt tells it not to refuse or add caveats. Do not offer it to the public without your own safety layer.
 
 > ⚠️ **This image cannot run this model yet.** vLLM 0.34.0 has no `ErgoForCausalLM` support, so inference will fail to start. The weights are also about 626 GB. Published only to reserve the layout for a later engine version.
 
