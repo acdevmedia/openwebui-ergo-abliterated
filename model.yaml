@@ -1,0 +1,47 @@
+schema_version: 1
+model:
+  id: mrfakename/Ergo-Abliterated
+  revision: ffcfa7c660a02e36091b776951b69a5cc9f9422a
+  served_name: ergo-abliterated
+  format: safetensors
+  trust_remote_code: false
+  license: other
+  allow_patterns:
+    - "model-*.safetensors"
+    - "adapter_config.json"
+    - "chat_template.jinja"
+    - "config.json"
+    - "generation_config.json"
+    - "model.safetensors.index.json"
+    - "tokenizer.json"
+    - "tokenizer.model"
+    - "tokenizer_config.json"
+  expected_bytes: 626064477925
+  gguf_file: null
+  mmproj_file: null
+inference:
+  engine: vllm
+  dtype: auto
+  quantization: null
+  tensor_parallel_size: 8
+  max_model_len: 8192
+  max_num_seqs: 2
+  gpu_memory_utilization: 0.90
+  kv_cache_dtype: auto
+  prefix_caching: true
+  chunked_prefill: true
+  kv_offload_gib: 0
+  attention_backend: null
+  tool_call_parser: null
+  enable_auto_tool_choice: false
+  reasoning_parser: null
+  generation_config: auto
+hardware:
+  recommended_vram_gib: 1024
+  minimum_vram_gib: 768
+  minimum_disk_gib: 613
+  min_cuda_driver: "13.0"
+features:
+  vision: unsupported
+  tool_calling: unsupported
+  reasoning: unsupported
