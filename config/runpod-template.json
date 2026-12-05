@@ -1,5 +1,5 @@
 {
-  "name": "Open WebUI · Ergo Abliterated",
+  "name": "Ergo Abliterated Open WebUI One Click",
   "imageName": "ghcr.io/acdevmedia/openwebui-ergo-abliterated:1",
   "containerDiskInGb": 30,
   "volumeInGb": 630,
